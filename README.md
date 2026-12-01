@@ -6,9 +6,9 @@ the offline helpers and fixtures. These are narrow prototypes and templates.
 
 ## Download
 
-- [Five DevOps / AIOps utilities — ZIP](https://raw.githubusercontent.com/PhoenixPlatformHQ/phoenix-field-kit/main/downloads/phoenix-devops-aiops-v0.1.zip)
-- [Port Name Checker — ZIP](https://raw.githubusercontent.com/PhoenixPlatformHQ/phoenix-field-kit/main/utilities/port-name-check/port-name-check-free.zip)
-- [Complete repository — ZIP](https://github.com/PhoenixPlatformHQ/phoenix-field-kit/archive/refs/heads/main.zip)
+- [Five DevOps / AIOps utilities — ZIP](https://raw.githubusercontent.com/Serdhub/phoenix-field-kit/main/downloads/phoenix-devops-aiops-v0.1.zip)
+- [Port Name Checker — ZIP](https://raw.githubusercontent.com/Serdhub/phoenix-field-kit/main/utilities/port-name-check/port-name-check-free.zip)
+- [Complete repository — ZIP](https://github.com/Serdhub/phoenix-field-kit/archive/refs/heads/main.zip)
 
 The five-tool ZIP includes `utilities/devops-aiops` and documentation. After
 extracting it, open a terminal in `utilities/devops-aiops`. With Python 3.10+:
@@ -45,13 +45,13 @@ Follow [Phoenix on TikTok](https://www.tiktok.com/@phoenixplatformhq) or
 [YouTube](https://www.youtube.com/channel/UCR8s1SbzXYewvR-Tf9UJ82Q) for reproducible
 DevOps failure demos and free labs. Star this repository to find the kit again.
 
-For a reproducible issue or an unmet workflow need, [open a GitHub issue](https://github.com/PhoenixPlatformHQ/phoenix-field-kit/issues).
+For a reproducible issue or an unmet workflow need, [open a GitHub issue](https://github.com/Serdhub/phoenix-field-kit/issues).
 Include the tool, version/commit, sanitized example, command, exit code, expected
 and actual result. Do not post credentials, personal data or company logs.
 
 ## More resources
 
-- [DNS Doctor](https://github.com/PhoenixPlatformHQ/dns-doctor) — separate Kubernetes DNS troubleshooting CLI.
+- [DNS Doctor](https://github.com/Serdhub/dns-doctor) — separate Kubernetes DNS troubleshooting CLI.
 - [MCP / AI Agent Production Safety Checklist](agentic-ops/MCP_PRODUCTION_SAFETY_CHECKLIST.md).
 - [Executed publication checks](docs/PUBLICATION_QA.md).
 - [Technical references](docs/UTILITY_REFERENCES.md).
