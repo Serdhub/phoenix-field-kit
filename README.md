@@ -59,7 +59,7 @@ and actual result. Do not post credentials, personal data or company logs.
 
 Audit exit 0 means no selected failures in the provided input; it does not certify
 health, connectivity, production readiness or complete redaction. Sample images
-and job names are placeholders. These free resources do not establish paid demand.
+and job names are placeholders.
 
 ---
 
